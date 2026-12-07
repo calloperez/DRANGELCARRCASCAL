@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+/* Sistema de diseño — Plastic Surgery Pro
+   Marfil + azul noche + dorado (identidad Dr. Ángel Carrascal) */
+@theme {
+  /* Tema oscuro: azul noche del logo como fondo, dorado como acento */
+  --color-ivory: #070f1c;        /* fondo de página */
+  --color-surface: #0d1a2d;      /* tarjetas */
+  --color-ink: #f4eee3;          /* texto fuerte, cifras y títulos */
+  --color-navy-950: #050b15;
+  --color-navy-900: #12203a;
+  --color-navy-800: #1b2c4a;
+  --color-champagne: #4a4232;
+  --color-champagne-50: #1a2538;
+  --color-gold-300: #d9b977;
+  --color-gold-500: #b8924a;
+  --color-gold-700: #d9b977;
+  --color-graphite: #e6e0d4;
+  --color-stone: #96a0b2;
+  --color-line: #1e2c44;
+  --color-success: #5cc193;
+  --color-warning: #e7b04f;
+  --color-danger: #ea7b70;
+
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+
+  --radius-card: 12px;
+  --shadow-card: 0 1px 0 rgb(255 255 255 / 0.03) inset, 0 20px 40px -24px rgb(0 0 0 / 0.6);
+}
+
+html {
+  color-scheme: dark;
+}
+
+html,
+body {
+  background: var(--color-ivory);
+  color: var(--color-graphite);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Cifras alineadas en tablas y KPIs */
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-gold-500);
+  outline-offset: 2px;
+}
