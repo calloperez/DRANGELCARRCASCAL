@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+/* Sistema de diseño — Plastic Surgery Pro
+   Marfil + azul noche + dorado (identidad Dr. Ángel Carrascal) */
+@theme {
+  --color-ivory: #faf7f2;
+  --color-surface: #ffffff;
+  --color-navy-950: #0b1626;
+  --color-navy-900: #12203a;
+  --color-navy-800: #1b2c4a;
+  --color-champagne: #e9dcc4;
+  --color-champagne-50: #f6f0e4;
+  --color-gold-300: #d9b977;
+  --color-gold-500: #b8924a;
+  --color-gold-700: #8a6a2f;
+  --color-graphite: #23262b;
+  --color-stone: #6b6f76;
+  --color-line: #ece5d8;
+  --color-success: #2f7d5b;
+  --color-warning: #b7791f;
+  --color-danger: #b4423a;
+
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+
+  --radius-card: 12px;
+  --shadow-card: 0 1px 2px rgb(11 22 38 / 0.04), 0 4px 16px rgb(11 22 38 / 0.04);
+}
+
+html,
+body {
+  background: var(--color-ivory);
+  color: var(--color-graphite);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Cifras alineadas en tablas y KPIs */
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-gold-500);
+  outline-offset: 2px;
+}
